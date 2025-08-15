@@ -1,0 +1,626 @@
+/* About Page Styles */
+.about-page {
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Container */
+.container {
+  max-width: clamp(320px, 90vw, 1200px);
+  margin: 0 auto;
+  padding: 0 clamp(15px, 4vw, 40px);
+}
+
+/* Hero Section */
+.about-hero {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: clamp(80px, 15vh, 120px) 0 clamp(60px, 10vh, 80px);
+  position: relative;
+  overflow: hidden;
+}
+
+.about-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.about-hero h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  margin-bottom: clamp(15px, 3vh, 25px);
+  line-height: 1.2;
+}
+
+.about-hero p {
+  font-size: clamp(1.1rem, 2.5vw, 1.3rem);
+  margin-bottom: clamp(40px, 8vh, 60px);
+  opacity: 0.9;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: clamp(20px, 4vw, 40px);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.stat-item {
+  text-align: center;
+  padding: clamp(15px, 3vw, 25px);
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.stat-number {
+  display: block;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-weight: 700;
+  color: #ffd700;
+  margin-bottom: 5px;
+}
+
+.stat-label {
+  font-size: clamp(0.9rem, 2vw, 1rem);
+  opacity: 0.9;
+}
+
+/* Mission & Vision Section */
+.mission-vision {
+  padding: clamp(60px, 12vh, 100px) 0;
+  background: #f8fafc;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: clamp(30px, 6vw, 60px);
+  align-items: stretch;
+}
+
+.mission-card,
+.vision-card {
+  background: white;
+  padding: clamp(30px, 6vw, 50px);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.mission-card::before,
+.vision-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+}
+
+.mission-card:hover,
+.vision-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.card-icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 25px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.card-icon svg {
+  width: 35px;
+  height: 35px;
+  stroke-width: 2;
+}
+
+.mission-card h3,
+.vision-card h3 {
+  font-size: clamp(1.3rem, 3vw, 1.6rem);
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #2d3748;
+}
+
+.mission-card p,
+.vision-card p {
+  font-size: clamp(1rem, 2.2vw, 1.1rem);
+  line-height: 1.7;
+  color: #4a5568;
+}
+
+/* About Story Section */
+.about-story {
+  padding: clamp(60px, 12vh, 100px) 0;
+  background: white;
+}
+
+.story-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(40px, 8vw, 80px);
+  align-items: center;
+}
+
+.story-text h2 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 700;
+  color: #2d3748;
+  margin-bottom: clamp(20px, 4vh, 30px);
+}
+
+.lead {
+  font-size: clamp(1.1rem, 2.5vw, 1.3rem);
+  font-weight: 500;
+  color: #667eea;
+  margin-bottom: clamp(20px, 4vh, 25px);
+  line-height: 1.6;
+}
+
+.story-text p {
+  font-size: clamp(1rem, 2.2vw, 1.1rem);
+  line-height: 1.7;
+  color: #4a5568;
+  margin-bottom: clamp(15px, 3vh, 20px);
+}
+
+.story-highlights {
+  margin-top: clamp(30px, 6vh, 40px);
+  display: grid;
+  gap: 15px;
+}
+
+.highlight-item {
+  padding: 15px 20px;
+  background: #f7fafc;
+  border-left: 4px solid #667eea;
+  border-radius: 0 10px 10px 0;
+  font-size: clamp(0.9rem, 2vw, 1rem);
+  color: #2d3748;
+}
+
+.highlight-item strong {
+  color: #667eea;
+  font-weight: 600;
+}
+
+.story-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-placeholder {
+  width: 100%;
+  height: clamp(300px, 40vh, 400px);
+  background: linear-gradient(135deg, #e2e8f0, #cbd5e0);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(1rem, 2.5vw, 1.2rem);
+  color: #718096;
+  font-weight: 500;
+}
+
+/* Values Section */
+.values-section {
+  padding: clamp(60px, 12vh, 100px) 0;
+  background: #f8fafc;
+}
+
+.values-section h2 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 700;
+  text-align: center;
+  color: #2d3748;
+  margin-bottom: clamp(40px, 8vh, 60px);
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: clamp(25px, 5vw, 40px);
+}
+
+.value-card {
+  background: white;
+  padding: clamp(25px, 5vw, 40px);
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.value-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.value-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 20px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.value-icon svg {
+  width: 30px;
+  height: 30px;
+  stroke-width: 2;
+}
+
+.value-card h3 {
+  font-size: clamp(1.2rem, 2.8vw, 1.4rem);
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 15px;
+}
+
+.value-card p {
+  font-size: clamp(0.95rem, 2.1vw, 1.05rem);
+  line-height: 1.6;
+  color: #4a5568;
+}
+
+/* Leadership Section */
+.leadership-section {
+  padding: clamp(60px, 12vh, 100px) 0;
+  background: white;
+}
+
+.leadership-section h2 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 700;
+  text-align: center;
+  color: #2d3748;
+  margin-bottom: clamp(40px, 8vh, 60px);
+}
+
+.leadership-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: clamp(30px, 6vw, 50px);
+}
+
+.leader-card {
+  background: #f8fafc;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.leader-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.leader-image {
+  height: clamp(200px, 25vh, 250px);
+  background: linear-gradient(135deg, #e2e8f0, #cbd5e0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(1rem, 2.5vw, 1.2rem);
+  color: #718096;
+  font-weight: 500;
+}
+
+.leader-info {
+  padding: clamp(25px, 5vw, 35px);
+}
+
+.leader-info h3 {
+  font-size: clamp(1.3rem, 3vw, 1.5rem);
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 8px;
+}
+
+.leader-title {
+  font-size: clamp(1rem, 2.2vw, 1.1rem);
+  color: #667eea;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.leader-description {
+  font-size: clamp(0.95rem, 2.1vw, 1.05rem);
+  line-height: 1.6;
+  color: #4a5568;
+  margin-bottom: 20px;
+}
+
+.leader-qualifications {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.leader-qualifications span {
+  font-size: clamp(0.85rem, 1.9vw, 0.95rem);
+  color: #718096;
+  background: #e2e8f0;
+  padding: 5px 12px;
+  border-radius: 15px;
+  display: inline-block;
+  width: fit-content;
+}
+
+/* Achievements Section */
+.achievements-section {
+  padding: clamp(60px, 12vh, 100px) 0;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.achievements-section h2 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: clamp(40px, 8vh, 60px);
+}
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: clamp(25px, 5vw, 40px);
+}
+
+.achievement-card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: clamp(25px, 5vw, 35px);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.achievement-card:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.achievement-icon {
+  width: 50px;
+  height: 50px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.achievement-icon svg {
+  width: 25px;
+  height: 25px;
+  stroke-width: 2;
+}
+
+.achievement-card h3 {
+  font-size: clamp(1.2rem, 2.8vw, 1.4rem);
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.achievement-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.achievement-card li {
+  font-size: clamp(0.95rem, 2.1vw, 1.05rem);
+  line-height: 1.6;
+  margin-bottom: 12px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.achievement-card li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #ffd700;
+  font-weight: bold;
+}
+
+/* CTA Section */
+.about-cta {
+  padding: clamp(60px, 12vh, 100px) 0;
+  background: #f8fafc;
+  text-align: center;
+}
+
+.cta-content h2 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 700;
+  color: #2d3748;
+  margin-bottom: clamp(20px, 4vh, 25px);
+}
+
+.cta-content p {
+  font-size: clamp(1.1rem, 2.5vw, 1.2rem);
+  line-height: 1.7;
+  color: #4a5568;
+  max-width: 600px;
+  margin: 0 auto clamp(30px, 6vh, 40px);
+}
+
+.cta-buttons {
+  display: flex;
+  gap: clamp(15px, 3vw, 25px);
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Button Styles */
+.btn {
+  display: inline-block;
+  padding: clamp(12px, 2.5vh, 16px) clamp(24px, 5vw, 32px);
+  font-size: clamp(1rem, 2.2vw, 1.1rem);
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 2px solid transparent;
+  text-align: center;
+  min-width: clamp(140px, 20vw, 160px);
+}
+
+.btn.primary {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+}
+
+.btn.primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+}
+
+.btn.secondary {
+  background: transparent;
+  color: #667eea;
+  border-color: #667eea;
+}
+
+.btn.secondary:hover {
+  background: #667eea;
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .story-content {
+    grid-template-columns: 1fr;
+    gap: clamp(30px, 6vh, 40px);
+  }
+  
+  .story-image {
+    order: -1;
+  }
+  
+  .hero-stats {
+    grid-template-columns: 1fr;
+    max-width: 300px;
+  }
+  
+  .cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .btn {
+    width: 100%;
+    max-width: 280px;
+  }
+}
+
+@media (max-width: 576px) {
+  .content-grid,
+  .values-grid,
+  .leadership-grid,
+  .achievements-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .leader-qualifications {
+    flex-direction: column;
+  }
+  
+  .leader-qualifications span {
+    align-self: flex-start;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .about-hero,
+  .about-cta {
+    background: white !important;
+    color: black !important;
+  }
+  
+  .mission-card,
+  .vision-card,
+  .value-card,
+  .leader-card,
+  .achievement-card {
+    break-inside: avoid;
+    box-shadow: none;
+    border: 1px solid #e2e8f0;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .about-page {
+    background: #1a202c;
+    color: #e2e8f0;
+  }
+  
+  .mission-card,
+  .vision-card,
+  .value-card,
+  .leader-card {
+    background: #2d3748;
+    color: #e2e8f0;
+  }
+  
+  .about-story {
+    background: #2d3748;
+  }
+  
+  .values-section,
+  .about-cta {
+    background: #1a202c;
+  }
+}
